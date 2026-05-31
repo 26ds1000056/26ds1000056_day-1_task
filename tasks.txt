@@ -2,3 +2,5 @@ Monday: Git basics
 Tuesday: Branching Practice 
 Wednesday: Merge Conflict
 Thursday: GitHub Push
+Practice git restore
+learn git log graph
