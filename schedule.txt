@@ -1,0 +1,4 @@
+Monday: Git Basics
+Tuesday: Branching Practuce
+Wednesday: Merge Conflict
+Thursday: GitHub Push
